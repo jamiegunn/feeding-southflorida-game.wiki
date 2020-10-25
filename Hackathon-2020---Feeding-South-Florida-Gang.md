@@ -13,3 +13,4 @@ Project planning:
 * [Lucid Spark White Board for Hackathon 2020](https://lucid.app/invitations/accept/8beaeb88-bedf-45fd-ba73-d7ea2331bcce)
 
 Join [Hackathon 2020 Discord Server](https://discord.gg/QZCjMC) 
+
